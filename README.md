@@ -55,3 +55,16 @@ lake exe cache get
 lake build Conjectures.Erdos.P953
 printf 'import Conjectures.Erdos.P953\n#print axioms Conjectures.Erdos.P953\n' | lake env lean --stdin
 ```
+
+## 有限格点示例 (Finite example)
+
+为什么需要水平位移？用 Python 3.9 或以上版本运行[示例](examples/finite_pattern.py)即可观察最小的多列构造。只需标准库。
+
+```bash
+python examples/finite_pattern.py 1
+python -B -m doctest examples/finite_pattern.py
+```
+
+当 $k=1$ 时，$b=2^k=2$，缩放分母为 $d=10^{12}b$。四列的高度参数为 $(-1,0,1,0)$，脚本算出的水平位移为 $(0,0,0,1)$。第二列和第四列等高。若省去最后一个位移，同一行的两点缩放后恰好相距 $2048$。加上位移后，距离变为 $2048+1/d$。
+
+脚本对 $0\le k\le5$ 中指定的一个尺度，按 [`Pattern` 的不等式](Conjectures/Erdos/P953.lean#L153-L158) 逐列求最小非负整数位移。这种算法与 Lean 中对得分上确界取整的做法可以产生不同的位移。脚本用整数运算检查各列的半径约束和每对列的平方距离极值，无需枚举每列的 $d/4$ 个点。任意尺度的结论见 [Lean 证明](Conjectures/Erdos/P953.lean#L784-L845)。
