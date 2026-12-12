@@ -12,6 +12,8 @@
 
 **English statement.** For every sufficiently large real $R$, there is a measurable subset of the open disk of radius $R$ in the plane with area at least $c\sqrt R$ for an absolute constant $c>0$, such that no two distinct points of the set are an integer distance apart.
 
+[证明导读与显式常数](PROOF.md) 说明格点构造如何给出面积下界，并逐步推导一组可取的 $R_0$ 和 $c$。
+
 ## 形式化定理签名 (Formal Statement)
 
 ```lean
