@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the tag or commit used and see the README for individual ProofMesh contributions."
+title: "Erdős Problem 953: A Square-Root Area Lower Bound for Planar Sets Avoiding Integer Distances in Lean 4"
+type: software
+authors:
+  - name: ProofMesh contributors
+    website: https://github.com/ProofMesh-org/ProofMesh
+repository-code: https://github.com/OurGoldbachProofs/erdos-p953
+url: https://github.com/OurGoldbachProofs/erdos-p953
+license: Apache-2.0
+abstract: "For every sufficiently large real radius R, the open disk contains a measurable set of area at least c times the square root of R, for an absolute c > 0, with no integer distance between distinct points. This Lean 4 formalization is maintained by OurGoldbachProofs."
+keywords:
+  - discrete geometry
+  - integer distances
+  - Erdős problems
+  - Lean 4
+  - mathlib
+  - formal verification
